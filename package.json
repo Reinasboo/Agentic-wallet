@@ -41,7 +41,7 @@
     "format:check": "prettier --check \"**/*.{ts,tsx,json,md}\""
   },
   "dependencies": {
-    "@solana/spl-token": "^0.4.0",
+    "@solana/spl-token": "^0.4.15",
     "@solana/web3.js": "^1.91.0",
     "bs58": "^5.0.0",
     "cors": "^2.8.5",
